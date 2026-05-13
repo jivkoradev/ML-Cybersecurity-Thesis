@@ -1,0 +1,12 @@
+Dataset Used:
+Cybersecurity Intrusion Detection Dataset
+
+Source:
+Kaggle
+
+Classes:
+- Normal Traffic
+- DDoS
+- Malware
+- Phishing
+- Brute Force
